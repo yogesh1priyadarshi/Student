@@ -1,43 +1,159 @@
 # Student Management System
 
-A full-stack Student Management System built using modern web technologies.  
-This project helps manage students, batches, families, attendance, and other educational operations.
+A full-stack Student Management System built using React, Tailwind CSS, Node.js, and MongoDB.
+
+This project helps manage students, admin operations, and educational data efficiently.
 
 ---
 
-## 🚀 Features
+# 🚀 Tech Stack
 
-- Student Management
-- Batch Management
-- Family Details
-- Authentication & Authorization
-- Dashboard
-- Responsive UI
-- API Integration
-- Protected Routes
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
+## Frontend (Client)
 - React.js
-- React Router DOM
-- Axios
-- Tailwind CSS / CSS
+- Tailwind CSS
+- Data Encryption
 
-### Backend
+## Backend (Server)
 - Node.js
 - Express.js
+- Data Encryption
 
-### Database
-- Supabase / PostgreSQL
+## Database
+- MongoDB
 
 ---
 
-## 📂 Project Setup
+# 📁 Project Structure
+
+```bash
+Student/
+│
+├── client/     # Frontend React Application
+│
+├── server/     # Backend Node.js Application
+│
+└── README.md
+```
+
+---
+
+# ⚙️ Installation & Setup
 
 ## 1️⃣ Clone the Repository
 
 ```bash
 git clone https://github.com/yogesh1priyadarshi/Student.git
+```
+
+---
+
+## 2️⃣ Navigate to Project Folder
+
+```bash
+cd Student
+```
+
+---
+
+# 🖥️ Frontend Setup (Client)
+
+## Go to Client Folder
+
+```bash
+cd client
+```
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+## Run Frontend
+
+```bash
+npm run dev
+```
+
+Frontend will start on:
+
+```bash
+http://localhost:5173
+```
+
+---
+
+# 🛠️ Backend Setup (Server)
+
+## Go to Server Folder
+
+```bash
+cd server
+```
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+## Build Server
+
+```bash
+npm build
+```
+
+## Run Backend
+
+```bash
+npm run dev
+```
+
+Backend will start on:
+
+```bash
+http://localhost:5001
+```
+
+---
+
+# 🔐 Admin Login Credentials
+
+## Admin Login
+
+```bash
+Email: admin@example.com
+Password: admin123
+```
+
+---
+
+# 🌟 Features
+
+- Student Management
+- Secure Authentication
+- REST API Integration
+- Encrypted Data Handling
+- Modern UI with Tailwind CSS
+
+---
+
+# 📦 Environment Variables
+
+Create a `.env` file inside the `server` folder.
+
+Example:
+
+```env
+PORT=5001
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+
+---
+
+
+
+# 👨‍💻 Author
+
+Yogesh Priyadarshi
